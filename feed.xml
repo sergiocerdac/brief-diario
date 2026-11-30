@@ -10,6 +10,14 @@
     <itunes:category text="News"/>
     <atom:link href="https://sergiocerdac.github.io/brief-diario/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Brief del lunes 30 de noviembre de 2026</title>
+      <description>Anthropic cierra su primera semana volátil en Nasdaq, Marvell compra Lumentum por US$115.000M, Palo Alto Networks adquiere Applied Compute, IA domina el financiamiento inicial en LatAm y avanza el fondo de fondos de CORFO.</description>
+      <pubDate>Mon, 30 Nov 2026 07:00:00 -0400</pubDate>
+      <guid isPermaLink="false">brief-2026-11-30</guid>
+      <enclosure url="https://sergiocerdac.github.io/brief-diario/episodes/2026-11-30.mp3" length="2775312" type="audio/mpeg"/>
+      <itunes:duration>462</itunes:duration>
+    </item>
+    <item>
       <title>Brief del domingo 29 de noviembre de 2026</title>
       <description>Anthropic debuta en Nasdaq con IPO de US$81.300 millones, OpenAI y Google responden en IA, VC en LatAm y Chile se concentra, avanza el fondo de fondos de CORFO y Long Lake compra Amex GBT por US$6.300 millones.</description>
       <pubDate>Sun, 29 Nov 2026 07:00:00 -0400</pubDate>
