@@ -10,6 +10,14 @@
     <itunes:category text="News"/>
     <atom:link href="https://sergiocerdac.github.io/brief-diario/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Brief del martes 1 de diciembre de 2026</title>
+      <description>OpenAI cierra ronda de hasta US$20.000M, selloff tecnológico liderado por SoftBank, CrowdStrike compra Zscaler por US$43.900M, VC global apuesta por chips y cuántica, y CORFO recorta presupuesto 2027 pese al fondo de fondos.</description>
+      <pubDate>Tue, 01 Dec 2026 07:00:00 -0400</pubDate>
+      <guid isPermaLink="false">brief-2026-12-01</guid>
+      <enclosure url="https://sergiocerdac.github.io/brief-diario/episodes/2026-12-01.mp3" length="2767392" type="audio/mpeg"/>
+      <itunes:duration>461</itunes:duration>
+    </item>
+    <item>
       <title>Brief del lunes 30 de noviembre de 2026</title>
       <description>Anthropic cierra su primera semana volátil en Nasdaq, Marvell compra Lumentum por US$115.000M, Palo Alto Networks adquiere Applied Compute, IA domina el financiamiento inicial en LatAm y avanza el fondo de fondos de CORFO.</description>
       <pubDate>Mon, 30 Nov 2026 07:00:00 -0400</pubDate>
