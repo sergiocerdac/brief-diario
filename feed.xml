@@ -10,6 +10,14 @@
     <itunes:category text="News"/>
     <atom:link href="https://sergiocerdac.github.io/brief-diario/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Brief del jueves 3 de diciembre de 2026</title>
+      <description>Discovery Loop de Jeff Dean levanta US$1.200M, Google supera a Anthropic en gasto de modelos, Corfo podría invertir en fondos VC y Snowflake compra Observe.</description>
+      <pubDate>Thu, 03 Dec 2026 07:00:00 -0400</pubDate>
+      <guid isPermaLink="false">brief-2026-12-03</guid>
+      <enclosure url="https://sergiocerdac.github.io/brief-diario/episodes/2026-12-03.mp3" length="2826000" type="audio/mpeg"/>
+      <itunes:duration>471</itunes:duration>
+    </item>
+    <item>
       <title>Brief del miércoles 2 de diciembre de 2026</title>
       <description>Anthropic rumbo al Nasdaq 100, recortes en Microsoft, Snowflake compra Observe, venture capital en Chile sube a 854 millones y se concentra en toda América Latina.</description>
       <pubDate>Wed, 02 Dec 2026 07:00:00 -0400</pubDate>
