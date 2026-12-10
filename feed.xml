@@ -10,6 +10,14 @@
     <itunes:category text="News"/>
     <atom:link href="https://sergiocerdac.github.io/brief-diario/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Brief del jueves 10 de diciembre de 2026</title>
+      <description>Cognition llega a US$78.000M de valorización; Jensen Huang admite desvío de chips Nvidia a China; startups chinas StepFun e Infinigence congelan IPO; CORFO revela 72 proyectos y delegación a CES 2027.</description>
+      <pubDate>Thu, 10 Dec 2026 07:00:00 -0400</pubDate>
+      <guid isPermaLink="false">brief-2026-12-10</guid>
+      <enclosure url="https://sergiocerdac.github.io/brief-diario/episodes/2026-12-10.mp3" length="2801808" type="audio/mpeg"/>
+      <itunes:duration>466</itunes:duration>
+    </item>
+    <item>
       <title>Brief del miércoles 9 de diciembre de 2026</title>
       <description>Blue Origin levanta más de US$10.000M con Amazon, Open AI y Nvidia; Tesla y SpaceX rompen fusión; Microsoft pide regular la IA; estándar de agentes IA; VC en Chile se enfría frente a Argentina y Colombia.</description>
       <pubDate>Wed, 09 Dec 2026 07:00:00 -0400</pubDate>
