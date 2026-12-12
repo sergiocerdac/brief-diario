@@ -10,6 +10,14 @@
     <itunes:category text="News"/>
     <atom:link href="https://sergiocerdac.github.io/brief-diario/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Brief del sábado 12 de diciembre de 2026</title>
+      <description>OpenAI pierde terreno ante Anthropic, rondas gigantes en IA y defensa (Overland AI, Discovery Loop, Blue Origin), capital de riesgo récord en Chile, Safran compra Theon y despidos tech por gasto en IA.</description>
+      <pubDate>Sat, 12 Dec 2026 07:00:00 -0400</pubDate>
+      <guid isPermaLink="false">brief-2026-12-12</guid>
+      <enclosure url="https://sergiocerdac.github.io/brief-diario/episodes/2026-12-12.mp3" length="2900304" type="audio/mpeg"/>
+      <itunes:duration>483</itunes:duration>
+    </item>
+    <item>
       <title>Brief del viernes 11 de diciembre de 2026</title>
       <description>Wall Street cae por dudas sobre la IA y Nscale pausa un centro de datos; Discovery Loop de Jeff Dean levanta US$1.200M semilla; Bristol Myers Squibb compra Halia por US$1.800M; ANID abre fondo para startups chilenas hasta el 15 de diciembre.</description>
       <pubDate>Fri, 11 Dec 2026 07:00:00 -0400</pubDate>
