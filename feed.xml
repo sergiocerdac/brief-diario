@@ -10,6 +10,14 @@
     <itunes:category text="News"/>
     <atom:link href="https://sergiocerdac.github.io/brief-diario/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Brief del domingo 13 de diciembre de 2026</title>
+      <description>Dario Amodei, personaje del año de Time, rondas de tres mil millones para Cognition y Baseten, freno del venture capital en Latinoamérica en 2026, fondo de fondos de Corfo y M&amp;A por más de treinta mil millones en Capital Power, Ashland y Covestro.</description>
+      <pubDate>Sun, 13 Dec 2026 07:00:00 -0400</pubDate>
+      <guid isPermaLink="false">brief-2026-12-13</guid>
+      <enclosure url="https://sergiocerdac.github.io/brief-diario/episodes/2026-12-13.mp3" length="2805408" type="audio/mpeg"/>
+      <itunes:duration>467</itunes:duration>
+    </item>
+    <item>
       <title>Brief del sábado 12 de diciembre de 2026</title>
       <description>OpenAI pierde terreno ante Anthropic, rondas gigantes en IA y defensa (Overland AI, Discovery Loop, Blue Origin), capital de riesgo récord en Chile, Safran compra Theon y despidos tech por gasto en IA.</description>
       <pubDate>Sat, 12 Dec 2026 07:00:00 -0400</pubDate>
