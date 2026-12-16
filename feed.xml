@@ -10,6 +10,14 @@
     <itunes:category text="News"/>
     <atom:link href="https://sergiocerdac.github.io/brief-diario/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Brief del miércoles 16 de diciembre de 2026</title>
+      <description>Google, OpenAI y Anthropic suben la apuesta en agentes de IA, ClickHouse llega a 25 mil millones de dólares, Corfo avanza en el Congreso y Trump Media se fusiona con TAE Technologies.</description>
+      <pubDate>Wed, 16 Dec 2026 07:00:00 -0400</pubDate>
+      <guid isPermaLink="false">brief-2026-12-16</guid>
+      <enclosure url="https://sergiocerdac.github.io/brief-diario/episodes/2026-12-16.mp3" length="2751840" type="audio/mpeg"/>
+      <itunes:duration>458</itunes:duration>
+    </item>
+    <item>
       <title>Brief del martes 15 de diciembre de 2026</title>
       <description>Google abre Gemini a Anthropic y OpenAI, semana de rondas gigantes en IA (Overland AI, DatologyAI, Exa), Corfo busca invertir en fondos VC en Chile y Safran compra Theon.</description>
       <pubDate>Tue, 15 Dec 2026 07:00:00 -0400</pubDate>
