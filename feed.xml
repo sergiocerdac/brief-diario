@@ -10,6 +10,14 @@
     <itunes:category text="News"/>
     <atom:link href="https://sergiocerdac.github.io/brief-diario/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Brief del viernes 18 de diciembre de 2026</title>
+      <description>Demanda estatal contra labs de IA, financiamiento de Anthropic atado a Nvidia, multas a Google y TikTok, venture capital en Chile y LatAm, y la semana de fusiones y adquisiciones.</description>
+      <pubDate>Fri, 18 Dec 2026 07:00:00 -0400</pubDate>
+      <guid isPermaLink="false">brief-2026-12-18</guid>
+      <enclosure url="https://sergiocerdac.github.io/brief-diario/episodes/2026-12-18.mp3" length="2801952" type="audio/mpeg"/>
+      <itunes:duration>466</itunes:duration>
+    </item>
+    <item>
       <title>Brief del jueves 17 de diciembre de 2026</title>
       <description>Nvidia y el riesgo de crédito en los chips de IA, Meta bajo presión regulatoria en Europa, el boom de venture capital en seguridad de agentes de IA, y cómo se concentra el capital en Chile y la región.</description>
       <pubDate>Thu, 17 Dec 2026 07:00:00 -0400</pubDate>
