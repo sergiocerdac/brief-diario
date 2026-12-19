@@ -10,6 +10,14 @@
     <itunes:category text="News"/>
     <atom:link href="https://sergiocerdac.github.io/brief-diario/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Brief del sábado 19 de diciembre de 2026</title>
+      <description>Trump y Xi hablan de exportar más chips a China, Apple y Micron firman por 8.500 millones en memoria, M&amp;A de la semana, y freno de fin de año del venture capital en Chile y Latinoamérica.</description>
+      <pubDate>Sat, 19 Dec 2026 07:00:00 -0400</pubDate>
+      <guid isPermaLink="false">brief-2026-12-19</guid>
+      <enclosure url="https://sergiocerdac.github.io/brief-diario/episodes/2026-12-19.mp3" length="3038976" type="audio/mpeg"/>
+      <itunes:duration>506</itunes:duration>
+    </item>
+    <item>
       <title>Brief del viernes 18 de diciembre de 2026</title>
       <description>Demanda estatal contra labs de IA, financiamiento de Anthropic atado a Nvidia, multas a Google y TikTok, venture capital en Chile y LatAm, y la semana de fusiones y adquisiciones.</description>
       <pubDate>Fri, 18 Dec 2026 07:00:00 -0400</pubDate>
