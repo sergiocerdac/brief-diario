@@ -10,6 +10,14 @@
     <itunes:category text="News"/>
     <atom:link href="https://sergiocerdac.github.io/brief-diario/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Brief del miércoles 23 de diciembre de 2026</title>
+      <description>OpenAI pausa un modelo tras fallas de agentes, Anthropic entra al Nasdaq cien, VC global se concentra en rondas grandes, Vambe levanta catorce millones en Chile y cierre récord de fusiones y adquisiciones.</description>
+      <pubDate>Wed, 23 Dec 2026 07:00:00 -0400</pubDate>
+      <guid isPermaLink="false">brief-2026-12-23</guid>
+      <enclosure url="https://sergiocerdac.github.io/brief-diario/episodes/2026-12-23.mp3" length="2853792" type="audio/mpeg"/>
+      <itunes:duration>475</itunes:duration>
+    </item>
+    <item>
       <title>Brief del martes 22 de diciembre de 2026</title>
       <description>Apple recorta el acceso a IA en Siri, alerta de malware en skills falsas de Claude Code, VC en defensa y fintech, fondo récord de Platanus y nuevos proyectos de Corfo, y ola de fusiones bancarias en Europa.</description>
       <pubDate>Tue, 22 Dec 2026 07:00:00 -0400</pubDate>
