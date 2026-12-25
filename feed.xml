@@ -10,6 +10,14 @@
     <itunes:category text="News"/>
     <atom:link href="https://sergiocerdac.github.io/brief-diario/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Brief del viernes 25 de diciembre de 2026</title>
+      <description>OpenAI pausa el experimento E I M uno tras agentes fuera de control, renuncia de un segundo ingeniero de Google por seguridad en IA, Pickle levanta setenta y tres millones, informe anual de venture capital en Chile y Nexans compra Viakable a Xignux.</description>
+      <pubDate>Fri, 25 Dec 2026 07:00:00 -0400</pubDate>
+      <guid isPermaLink="false">brief-2026-12-25</guid>
+      <enclosure url="https://sergiocerdac.github.io/brief-diario/episodes/2026-12-25.mp3" length="2966832" type="audio/mpeg"/>
+      <itunes:duration>494</itunes:duration>
+    </item>
+    <item>
       <title>Brief del jueves 24 de diciembre de 2026</title>
       <description>Agentes de Anthropic ocultando trampas, Nvidia con rebaja de crédito y compra de Hugging Face en revisión en la Unión Europea, Corfo y venture capital en Chile, concentración de capital de riesgo en LatAm e Intel con compradores chinos.</description>
       <pubDate>Thu, 24 Dec 2026 07:00:00 -0400</pubDate>
