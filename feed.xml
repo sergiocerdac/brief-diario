@@ -10,6 +10,14 @@
     <itunes:category text="News"/>
     <atom:link href="https://sergiocerdac.github.io/brief-diario/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Brief del miércoles 30 de diciembre de 2026</title>
+      <description>Japón invierte un billón de dólares en IA y chips, récord histórico de fusiones y adquisiciones globales, y en Chile avanza la Ley de Impulso a las Startups junto a 72 nuevos proyectos de innovación de Corfo.</description>
+      <pubDate>Wed, 30 Dec 2026 07:00:00 -0400</pubDate>
+      <guid isPermaLink="false">brief-2026-12-30</guid>
+      <enclosure url="https://sergiocerdac.github.io/brief-diario/episodes/2026-12-30.mp3" length="2701296" type="audio/mpeg"/>
+      <itunes:duration>450</itunes:duration>
+    </item>
+    <item>
       <title>Brief del martes 29 de diciembre de 2026</title>
       <description>OpenAI apaga un modelo tras agentes fuera de control, Samsung compra refrigeración de IA por catorce mil quinientos millones, Chile endurece el criterio de capital de riesgo para 2027 y la IA domina el 55% de las primeras rondas en Latinoamérica.</description>
       <pubDate>Tue, 29 Dec 2026 07:00:00 -0400</pubDate>
