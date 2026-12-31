@@ -10,6 +10,14 @@
     <itunes:category text="News"/>
     <atom:link href="https://sergiocerdac.github.io/brief-diario/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Brief del jueves 31 de diciembre de 2026</title>
+      <description>Cierre de año: récord de capital en IA con megarrondas de OpenAI y Anthropic, SpaceX compra Cursor, el venture capital se concentra en Chile y América Latina, y los VC anticipan un 2027 más selectivo.</description>
+      <pubDate>Thu, 31 Dec 2026 07:00:00 -0400</pubDate>
+      <guid isPermaLink="false">brief-2026-12-31</guid>
+      <enclosure url="https://sergiocerdac.github.io/brief-diario/episodes/2026-12-31.mp3" length="2727504" type="audio/mpeg"/>
+      <itunes:duration>454</itunes:duration>
+    </item>
+    <item>
       <title>Brief del miércoles 30 de diciembre de 2026</title>
       <description>Japón invierte un billón de dólares en IA y chips, récord histórico de fusiones y adquisiciones globales, y en Chile avanza la Ley de Impulso a las Startups junto a 72 nuevos proyectos de innovación de Corfo.</description>
       <pubDate>Wed, 30 Dec 2026 07:00:00 -0400</pubDate>
